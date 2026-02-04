@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - GreenNest UMKM Story</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-800">
+
+    <nav class="flex items-center justify-between px-6 md:px-10 py-6 bg-white/90 backdrop-blur-md sticky top-0 z-50 shadow-sm">
+        <div class="text-2xl font-bold text-sage-dark flex items-center gap-2">
+            <i class="fas fa-leaf"></i> GreenNest
+        </div>
+
+        <div class="flex gap-5 items-center">
+            <button class="bg-sage-dark text-white px-6 py-2 rounded-full text-sm font-semibold hover:bg-green-900 transition hidden sm:block">
+                Join Mitra
+            </button>
+            
+            <div class="relative">
+                <button id="menu-btn" class="text-gray-600 hover:text-sage-dark p-2 rounded-full hover:bg-gray-100 transition focus:outline-none">
+                    <i class="fas fa-ellipsis-v text-xl"></i>
+                </button>
+
+                <div id="dropdown-menu" class="hidden absolute right-0 mt-4 w-56 bg-white rounded-3xl shadow-2xl border border-gray-100 overflow-hidden z-50">
+                    <div class="flex flex-col py-3">
+                        <a href="index.html" class="px-6 py-3 hover:bg-sage-light text-gray-700 hover:text-sage-dark transition flex items-center gap-3 font-medium">
+                            <i class="fas fa-home w-5 text-center"></i> Home
+                        </a>
+                        <a href="shop.html" class="px-6 py-3 hover:bg-sage-light text-gray-700 hover:text-sage-dark transition flex items-center gap-3 font-medium">
+                            <i class="fas fa-store w-5 text-center"></i> Produk
+                        </a>
+                        <a href="care.html" class="px-6 py-3 hover:bg-sage-light text-gray-700 hover:text-sage-dark transition flex items-center gap-3 font-medium">
+                            <i class="fas fa-newspaper w-5 text-center"></i> Berita
+                        </a>
+                        <a href="about.html" class="px-6 py-3 bg-sage-light text-sage-dark transition flex items-center gap-3 font-bold border-l-4 border-sage-dark">
+                            <i class="fas fa-info-circle w-5 text-center"></i> Tentang Kami
+                        </a>
+                        <hr class="my-2 border-gray-100 sm:hidden">
+                        <a href="#" class="px-6 py-3 text-sage-dark font-bold sm:hidden flex items-center gap-3">
+                            <i class="fas fa-handshake w-5 text-center"></i> Join Mitra
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-16 md:py-24 px-6 md:px-10">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+            <div class="text-center md:text-left order-2 md:order-1">
+                <span class="text-sage-dark font-bold uppercase tracking-widest text-xs">Our Story</span>
+                <h1 class="text-4xl md:text-5xl font-bold text-sage-dark mt-4 mb-8 leading-tight">Tumbuh Bersama Petani Lokal Indonesia</h1>
+                <p class="text-base md:text-lg text-gray-600 mb-6 leading-relaxed">
+                    GreenNest lahir dari sebuah keresahan sederhana: banyak petani tanaman hias dan sayur di pelosok desa kesulitan memasarkan hasil jerih payahnya secara adil.
+                </p>
+                <p class="text-base md:text-lg text-gray-600 mb-8 leading-relaxed">
+                    Didirikan pada tahun 2024, kami hadir sebagai jembatan teknologi untuk menghubungkan keindahan alam langsung ke pintu rumah Anda.
+                </p>
+                <div class="grid grid-cols-2 gap-8 justify-center md:justify-start">
+                    <div>
+                        <p class="text-3xl md:text-4xl font-bold text-sage-dark">500+</p>
+                        <p class="text-[10px] md:text-xs text-gray-500 uppercase tracking-widest font-bold">Mitra Petani</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl md:text-4xl font-bold text-sage-dark">12</p>
+                        <p class="text-[10px] md:text-xs text-gray-500 uppercase tracking-widest font-bold">Desa Binaan</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative order-1 md:order-2">
+                <img src="https://images.unsplash.com/photo-1595665593673-bf1ad72905c0?auto=format&fit=crop&q=80" class="rounded-[2rem] md:rounded-[3rem] shadow-2xl w-full h-[350px] md:h-[500px] object-cover">
+                <div class="absolute -bottom-6 -left-4 md:-bottom-8 md:-left-8 bg-white p-6 md:p-8 rounded-[1.5rem] md:rounded-[2rem] shadow-xl max-w-[250px] md:max-w-xs hidden sm:block">
+                    <p class="italic text-gray-600 text-sm md:text-base">"Misi kami adalah menghijaukan setiap rumah di Indonesia dengan produk yang beretika."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-sage-light px-6 md:px-10 rounded-[3rem] mx-4 md:mx-0">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-sage-dark mb-16">Visi & Misi Kami</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 md:p-10 rounded-[2.5rem] shadow-sm hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-sage-light rounded-full flex items-center justify-center text-sage-dark text-xl mb-6"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3 class="text-xl font-bold mb-4">Pemberdayaan UMKM</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Memastikan setiap petani mendapatkan harga yang layak dan edukasi teknologi berkelanjutan.</p>
+                </div>
+                <div class="bg-white p-8 md:p-10 rounded-[2.5rem] shadow-sm hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-sage-light rounded-full flex items-center justify-center text-sage-dark text-xl mb-6"><i class="fas fa-leaf"></i></div>
+                    <h3 class="text-xl font-bold mb-4">Kualitas Organik</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Menyediakan hasil bumi yang sehat tanpa pestisida kimia berbahaya bagi keluarga Anda.</p>
+                </div>
+                <div class="bg-white p-8 md:p-10 rounded-[2.5rem] shadow-sm hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-sage-light rounded-full flex items-center justify-center text-sage-dark text-xl mb-6"><i class="fas fa-globe-asia"></i></div>
+                    <h3 class="text-xl font-bold mb-4">Keberlanjutan</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Menggunakan kemasan ramah lingkungan dan meminimalisir jejak karbon.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 md:px-10">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-sage-dark mb-4">Kenali Petani Kami</h2>
+            <p class="text-gray-500 mb-16">Pahlawan di balik setiap daun segar yang Anda terima.</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+                <div class="group">
+                    <div class="overflow-hidden rounded-[2rem] mb-4">
+                        <img src="https://images.unsplash.com/photo-1592419044706-39796d40f98c?auto=format&fit=crop&q=80" class="w-full h-48 md:h-72 object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Pak Subur</h4>
+                    <p class="text-xs md:text-sm text-sage-dark font-semibold">Ahli Tomat Organik</p>
+                </div>
+                <div class="group">
+                    <div class="overflow-hidden rounded-[2rem] mb-4">
+                        <img src="https://images.unsplash.com/photo-1563294329-37330752a787?auto=format&fit=crop&q=80" class="w-full h-48 md:h-72 object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Ibu Ratna</h4>
+                    <p class="text-xs md:text-sm text-sage-dark font-semibold">Spesialis Tanaman Indoor</p>
+                </div>
+                <div class="group">
+                    <div class="overflow-hidden rounded-[2rem] mb-4">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80" class="w-full h-48 md:h-72 object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Kang Dadang</h4>
+                    <p class="text-xs md:text-sm text-sage-dark font-semibold">Petani Hidroponik</p>
+                </div>
+                <div class="group">
+                    <div class="overflow-hidden rounded-[2rem] mb-4">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80" class="w-full h-48 md:h-72 object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h4 class="font-bold text-lg">Mpok Siti</h4>
+                    <p class="text-xs md:text-sm text-sage-dark font-semibold">Kolektor Sukulen</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-sage-dark text-white py-16 px-6 md:px-10 rounded-t-[3rem]">
+        <div class="max-w-6xl mx-auto text-center">
+            <h3 class="text-2xl font-bold mb-6 flex items-center justify-center gap-2">
+                <i class="fas fa-leaf"></i> GreenNest
+            </h3>
+            <p class="text-gray-400 max-w-md mx-auto mb-8 text-sm">
+                Mari hijaukan Indonesia, satu tanaman lokal dalam satu waktu.
+            </p>
+            <div class="flex justify-center gap-6 mb-12">
+                <a href="#" class="hover:text-green-300 transition text-xl"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-green-300 transition text-xl"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="hover:text-green-300 transition text-xl"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p class="text-[10px] text-gray-500 tracking-widest uppercase">© 2026 GreenNest Indonesia. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

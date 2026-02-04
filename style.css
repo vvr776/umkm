@@ -1,0 +1,237 @@
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+
+:root {
+    --sage-light: #f3f5f2;
+    --sage-medium: #e3e8e1;
+    --sage-dark: #3a5a40;
+    --text-gray: #4b5563;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #1f2937;
+    scroll-behavior: smooth;
+}
+
+/* Custom Utilities based on Image */
+.bg-sage { background-color: var(--sage-light); }
+.bg-sage-dark { background-color: var(--sage-dark); }
+.text-sage-dark { color: var(--sage-dark); }
+
+.rounded-section { border-radius: 3rem; }
+.rounded-card { border-radius: 2rem; }
+
+.stats-glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.img-hover {
+    transition: transform 0.5s ease;
+}
+.img-hover:hover {
+    transform: scale(1.05);
+}
+/* style.css tambahan */
+.article-card {
+    transition: all 0.3s ease;
+    border: 1px solid #e5e7eb;
+}
+
+.article-card:hover {
+    background-color: var(--sage-light);
+    border-color: var(--sage-dark);
+}
+
+.gallery-img {
+    filter: grayscale(20%);
+    transition: all 0.5s ease;
+}
+
+.gallery-img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.02);
+}
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+
+:root {
+    --sage-light: #f3f5f2;
+    --sage-medium: #e3e8e1;
+    --sage-dark: #3a5a40;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #1f2937;
+    scroll-behavior: smooth;
+}
+
+.bg-sage { background-color: var(--sage-light); }
+.bg-sage-dark { background-color: var(--sage-dark); }
+.text-sage-dark { color: var(--sage-dark); }
+
+.rounded-card { border-radius: 2rem; }
+.rounded-section { border-radius: 3rem; }
+
+.stats-glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Hover Effect untuk Kartu Artikel */
+.article-card {
+    transition: all 0.3s ease;
+    border: 1px solid #e5e7eb;
+}
+.article-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--sage-dark);
+    box-shadow: 0 10px 30px -10px rgba(0,0,0,0.1);
+}
+
+.gallery-img {
+    transition: transform 0.5s ease;
+}
+.gallery-img:hover {
+    transform: scale(1.05);
+}
+/* style.css tambahan untuk Shop */
+.filter-btn {
+    padding: 0.5rem 1.5rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 1px solid #e5e7eb;
+}
+
+.filter-btn.active {
+    background-color: var(--sage-dark);
+    color: white;
+    border-color: var(--sage-dark);
+}
+
+.product-card {
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+/* style.css tambahan untuk Plant Care */
+.care-card {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.care-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+.icon-box {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background-color: var(--sage-light);
+    color: var(--sage-dark);
+}
+/* style.css tambahan untuk About */
+.vision-card {
+    border-left: 4px solid var(--sage-dark);
+    background: linear-gradient(to right, var(--sage-light), transparent);
+}
+
+.farmer-profile {
+    transition: all 0.3s ease;
+}
+
+.farmer-profile:hover {
+    transform: translateY(-10px);
+}
+
+.mission-circle {
+    width: 60px;
+    height: 60px;
+    background-color: var(--sage-dark);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+
+:root {
+    --sage-light: #f3f5f2;
+    --sage-medium: #e3e8e1;
+    --sage-dark: #3a5a40;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.bg-sage { background-color: var(--sage-light); }
+.bg-sage-dark { background-color: var(--sage-dark); }
+.text-sage-dark { color: var(--sage-dark); }
+
+.rounded-card { border-radius: 2rem; }
+.rounded-section { border-radius: 3rem; }
+
+.stats-glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Animasi & Dropdown */
+#dropdown-menu {
+    transition: all 0.2s ease-in-out;
+    transform-origin: top right;
+}
+
+#dropdown-menu.hidden {
+    display: none;
+    opacity: 0;
+    transform: scale(0.95);
+}
+
+.article-card {
+    transition: all 0.3s ease;
+    border: 1px solid #e5e7eb;
+}
+
+.article-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--sage-dark);
+}
+
+.gallery-img {
+    transition: transform 0.5s ease;
+}
+
+.gallery-img:hover {
+    transform: scale(1.05);
+}
+@media (max-width: 768px) {
+    /* Menghindari teks tertabrak navbar saat scroll di HP */
+    section {
+        padding-top: 5rem;
+    }
+    
+    /* Mengatur tinggi gambar hero khusus di HP */
+    .hero-image-mobile {
+        height: 300px;
+        border-radius: 2rem;
+        margin-top: 2rem;
+    }
+}
